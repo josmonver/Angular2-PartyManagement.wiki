@@ -1,1 +1,1 @@
-Welcome to the Angular2-PartyManagement wiki!!
+Welcome to the Angular2-PartyManagement wiki!
